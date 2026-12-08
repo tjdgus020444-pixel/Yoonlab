@@ -1,0 +1,11 @@
+node_modules
+dist
+bin
+backend/.venv
+backend/__pycache__
+backend/services/__pycache__
+backend/exports
+.git
+*.log
+*.bat
+.DS_Store

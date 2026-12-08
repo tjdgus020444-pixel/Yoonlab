@@ -1,0 +1,10 @@
+node_modules/
+dist/
+bin/
+backend/.venv/
+backend/exports/
+**/__pycache__/
+*.pyc
+*.log
+.env
+.DS_Store
